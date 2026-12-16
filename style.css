@@ -6,114 +6,142 @@
 
 body {
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  color: #1e293b;
-  background-color: #f8fafc;
+  background-color: #18191b;
+  color: #f1f5f9;
   line-height: 1.6;
 }
 
 .container {
-  width: 90%;
-  max-width: 1140px;
+  width: 92%;
+  max-width: 1160px;
   margin: 0 auto;
 }
 
-.top-bar {
-  background: #0f294a;
-  color: #e2e8f0;
-  font-size: 0.85rem;
-  padding: 8px 0;
+.site-header {
+  background-color: #1e2024;
+  border-bottom: 1px solid #2d3139;
 }
 
-.top-bar-inner {
+.header-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 0;
+  gap: 16px;
+}
+
+.school-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.emblem {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  border-radius: 50%;
+  background: #ffffff;
+  padding: 4px;
+}
+
+.tagline {
+  font-size: 0.78rem;
+  color: #cbd5e1;
+}
+
+.school-brand h1 {
+  font-size: 1.35rem;
+  line-height: 1.25;
+  color: #ffffff;
+}
+
+.location {
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
+
+.utility-bar {
+  background-color: #141518;
+  border-top: 1px solid #282c34;
+  font-size: 0.82rem;
+  padding: 6px 0;
+}
+
+.utility-inner {
   display: flex;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 10px;
+  color: #cbd5e1;
 }
 
-.navbar {
-  background: #ffffff;
-  border-bottom: 1px solid #e2e8f0;
-  position: sticky;
-  top: 0;
-  z-index: 100;
+.quick-links,
+.contact-strip {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.utility-bar a {
+  color: #cbd5e1;
+  text-decoration: none;
+}
+
+.utility-bar a:hover {
+  color: #60a5fa;
+}
+
+.main-nav {
+  background-color: #1e5bb8;
 }
 
 .nav-inner {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  padding: 14px 0;
-}
-
-.brand {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  text-decoration: none;
-  color: #0f294a;
-}
-
-.brand-mark {
-  background-color: #163d6e;
-  color: #fbbf24;
-  font-weight: 700;
-  padding: 8px 10px;
-  border-radius: 6px;
-  font-size: 0.95rem;
-}
-
-.brand-text strong {
-  display: block;
-  font-size: 1.05rem;
-  line-height: 1.2;
-}
-
-.brand-text small {
-  color: #64748b;
-  font-size: 0.8rem;
+  justify-content: flex-end;
+  min-height: 44px;
+  position: relative;
 }
 
 .nav-links {
   display: flex;
-  align-items: center;
-  gap: 24px;
+  gap: 22px;
+  flex-wrap: wrap;
 }
 
 .nav-links a {
+  color: #ffffff;
   text-decoration: none;
-  color: #334155;
+  font-size: 0.9rem;
   font-weight: 500;
-  font-size: 0.95rem;
+  padding: 10px 2px;
 }
 
 .nav-links a:hover {
-  color: #163d6e;
-}
-
-.nav-links .nav-cta {
-  background: #163d6e;
-  color: #ffffff;
-  padding: 8px 16px;
-  border-radius: 6px;
-}
-
-.nav-links .nav-cta:hover {
-  background: #0f294a;
-  color: #ffffff;
+  color: #bfdbfe;
 }
 
 .menu-btn {
   display: none;
   background: none;
-  border: 1px solid #cbd5e1;
-  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  color: #ffffff;
+  border-radius: 4px;
   padding: 4px 10px;
-  font-size: 1.2rem;
+  font-size: 1.1rem;
   cursor: pointer;
 }
 
 @media (max-width: 768px) {
+  .right-emblem {
+    display: none;
+  }
+
+  .school-brand h1 {
+    font-size: 1.1rem;
+  }
+
   .menu-btn {
     display: block;
   }
@@ -121,15 +149,14 @@ body {
   .nav-links {
     display: none;
     flex-direction: column;
-    align-items: flex-start;
+    gap: 6px;
     position: absolute;
     top: 100%;
     left: 0;
     right: 0;
-    background-color: #ffffff;
-    padding: 16px 5%;
-    border-bottom: 1px solid #e2e8f0;
-    gap: 14px;
+    background-color: #1e5bb8;
+    padding: 12px 4%;
+    z-index: 50;
   }
 
   .nav-links.active {
@@ -138,7 +165,7 @@ body {
 }
 
 .hero {
-  background: linear-gradient(135eg, #163d6e 0%, #0f294a 100%);
+  background: linear-gradient(135deg, #163d6e 0%, #0f294a 100%);
   color: #ffffff;
   padding: 64px 0;
 }
@@ -146,7 +173,7 @@ body {
 .hero-grid {
   display: grid;
   grid-template-columns: 1.3fr 1fr;
-  gap: 36;
+  gap: 36px;
   align-items: center;
 }
 
